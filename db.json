@@ -1,0 +1,34 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "john",
+      "course": "python",
+      "email": "john@gmail.com"
+    },
+    {
+      "id": 2,
+      "name": "jithin",
+      "course": "react",
+      "email": "jithin@gmail.com"
+    },
+    {
+      "id": 3,
+      "name": "riya",
+      "course": "Expressjs",
+      "email": "riya@gmail.com"
+    },
+    {
+      "id": 4,
+      "name": "joy",
+      "course": "javascript",
+      "email": "joy@gmail.com"
+    },
+    {
+      "name": "joy davi",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": 5
+    }
+  ]
+}
